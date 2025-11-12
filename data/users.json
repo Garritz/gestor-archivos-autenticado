@@ -1,0 +1,19 @@
+[
+  {
+    "id": "1762983860974",
+    "username": "gatoloco",
+    "email": "gatoloco@yaju.com",
+    "password": "$2a$10$vKJ4Nyjl/HrA./rPVreuHeBlyv670ilHtHToPLjSh3G1jHouKITgi",
+    "fullName": "Claudio Andres Lopez Jaime",
+    "createdAt": "2025-11-12T21:44:20.974Z",
+    "updatedAt": "2025-11-12T21:52:28.230Z"
+  },
+  {
+    "id": "1762984550085",
+    "username": "chaleco",
+    "email": "chaleco@correocaliente.com",
+    "password": "$2a$10$2w0pA6UPkgqTIgK7SRhZ8esByqBP.Fu6CPiz8AHTQkh1D6qEtZ78e",
+    "fullName": "Francisco López Contardo",
+    "createdAt": "2025-11-12T21:55:50.085Z"
+  }
+]
